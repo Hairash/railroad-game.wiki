@@ -1,6 +1,6 @@
 - [ ] Make scrollable field (react on touching edge of the window, make fullscreen)
 - [ ] Finish train animation (along the railroad)
-- [ ] Setup train (click on station, choose destination)
+- [ ] Setup train (click on station, choose destination)  
 ~~Add unpassable terrain type (rocks, water)~~
 
 ### Milestone Game with win conditions
